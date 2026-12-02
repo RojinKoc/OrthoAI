@@ -1,0 +1,30 @@
+# Patient data — never commit
+SINIF-*/
+VERI_AUGMENTED/
+*.bmp
+*.dcm
+dataset_labels.csv
+
+# Databases (contain patient records)
+*.db
+*.sqlite
+
+# Model weights (distributed via GitHub Releases)
+*.pt
+*.pth
+ckpts/
+
+# Documents
+*.docx
+~$*
+
+# OS / editor
+.DS_Store
+._*
+.idea/
+.vscode/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+venv/

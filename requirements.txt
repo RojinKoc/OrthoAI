@@ -1,0 +1,6 @@
+streamlit>=1.37
+torch>=2.0
+torchvision>=0.15
+pandas
+numpy
+Pillow
